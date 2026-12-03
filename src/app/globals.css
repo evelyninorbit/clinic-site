@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/*
+ * 設計 token：全部來自 fig 檔的 Style Guide
+ * （1. Typography、2. Icons & Colors）。
+ * 寫在 @theme 裡，Tailwind v4 會自動產生對應的 utility，
+ * 例如 --color-ink → text-ink / bg-ink / border-ink。
+ */
+@theme {
+  /* Colors（2. Icons & Colors） */
+  --color-white: #ffffff; /* 白色 */
+  --color-warm-white: #f7f4ef; /* 暖白色 */
+  --color-beige: #ece6de; /* 米杏色 */
+  --color-wood: #d8c7b2; /* 淺木色：Header hover 底線、輪播指示線 */
+  --color-ink: #454545; /* 墨灰色：主要文字 */
+  --color-brown: #756455; /* 深棕色：文字 hover */
+  --color-header-line: #e5e0d8; /* 分頁 Header 的下框線 */
+
+  /* Typography（1. Typography）：字型只有 Noto Sans TC */
+  --font-sans: "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", sans-serif;
+
+  /*
+   * 字級：H1 36 / H2 32 / H3 24 / H4 20 / H5 18。
+   * fig 裡的行高是 100%，但 Figma 的單行文字框高度實際是字級的 1.2 倍
+   * （例如 24px 文字框高 29px），所以這裡用 1.2 才會跟設計稿對得上。
+   */
+  --text-h1: 36px;
+  --text-h1--line-height: 1.2;
+  --text-h2: 32px;
+  --text-h2--line-height: 1.2;
+  --text-h3: 24px;
+  --text-h3--line-height: 1.2;
+  --text-h4: 20px;
+  --text-h4--line-height: 1.2;
+  --text-h5: 18px;
+  --text-h5--line-height: 1.2;
+}
+
+body {
+  background: var(--color-white);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
